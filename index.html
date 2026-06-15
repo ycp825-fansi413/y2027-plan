@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISZN 2027年度運勢書 ✕ 雙系統整合行銷企劃</title>
+    <style>
+        :root {
+            --bg-dark: #0B0F19;
+            --bg-card: #161F32;
+            --primary: #D4AF37;
+            --primary-hover: #AA8C2C;
+            --text-main: #F3F4F6;
+            --text-muted: #9CA3AF;
+            --border: #23304A;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Microsoft JhengHei", sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            line-height: 1.7;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        /* Header */
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+            border-bottom: 2px solid var(--border);
+            padding-bottom: 30px;
+        }
+
+        .tag {
+            background: rgba(212, 175, 55, 0.1);
+            color: var(--primary);
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        header h1 {
+            font-size: 36px;
+            margin: 15px 0 10px 0;
+            color: var(--text-main);
+            letter-spacing: 1px;
+        }
+
+        header p {
+            color: var(--text-muted);
+            font-size: 16px;
+        }
+
+        /* Section Universal */
+        section {
+            margin-bottom: 50px;
+            background-color: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 35px;
+        }
+
+        h2 {
+            font-size: 24px;
+            color: var(--primary);
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            border-left: 4px solid var(--primary);
+            padding-left: 12px;
+        }
+
+        /* Triangle Asset Mapping */
+        .asset-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .asset-card {
+            background: rgba(11, 15, 25, 0.5);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .asset-card h4 {
+            color: var(--primary);
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+
+        .asset-card a {
+            color: #58a6ff;
+            text-decoration: none;
+            font-size: 14px;
+            word-break: break-all;
+        }
+
+        /* Tabs/Schemes */
+        .scheme-box {
+            background: rgba(11, 15, 25, 0.4);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 25px;
+            margin-bottom: 25px;
+        }
+
+        .scheme-box:last-child {
+            margin-bottom: 0;
+        }
+
+        .scheme-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 10px;
+        }
+
+        .scheme-title {
+            font-size: 20px;
+            font-weight: bold;
+            color: var(--text-main);
+        }
+
+        .price-badge {
+            background: var(--primary);
+            color: var(--bg-dark);
+            padding: 4px 12px;
+            border-radius: 4px;
+            font-weight: bold;
+            font-size: 15px;
+        }
+
+        ul {
+            list-style-type: none;
+            margin-left: 0;
+        }
+
+        li {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 8px;
+        }
+
+        li::before {
+            content: "•";
+            color: var(--primary);
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+
+        .blockquote {
+            background: rgba(255, 255, 255, 0.03);
+            border-left: 3px solid var(--primary);
+            padding: 15px;
+            margin-top: 15px;
+            font-style: italic;
+            color: var(--text-muted);
+            font-size: 15px;
+        }
+
+        /* Data Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            font-size: 15px;
+        }
+
+        th, td {
+            border: 1px solid var(--border);
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: rgba(212, 175, 55, 0.1);
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        tr:nth-child(even) {
+            background-color: rgba(255, 255, 255, 0.01);
+        }
+
+        /* Budget Visual Bar */
+        .budget-container {
+            margin-top: 20px;
+        }
+
+        .budget-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        .progress-bar-bg {
+            background: var(--bg-dark);
+            border-radius: 6px;
+            height: 12px;
+            width: 100%;
+            margin-bottom: 18px;
+            overflow: hidden;
+            border: 1px solid var(--border);
+        }
+
+        .progress-bar-fill {
+            background: linear-gradient(90deg, var(--primary-hover), var(--primary));
+            height: 100%;
+            border-radius: 6px;
+        }
+
+        footer {
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 13px;
+            margin-top: 30px;
+            border-top: 1px solid var(--border);
+            padding-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <span class="tag">行銷專案小組決議</span>
+            <h1>《2027年度運勢書 ✕ 雙系統》整合推廣企劃</h1>
+            <p>鎖定 7/15 實體書首波發售 • 建立高客單價變現閉環</p>
+        </header>
+
+        <!-- 一、市場調研依據 -->
+        <section id="market-research">
+            <h2>一、 市場調研與高客單價溢價依據</h2>
+            <p style="margin-bottom: 15px;">依據近年群眾募資平台與高階知識付費市場去識別化數據交叉分析，純實體書籍在傳統通路易陷入價格戰。然而，引入既有數位工具資產協同銷售時，能有效將產品由「單次出版品」升格為「年度決策服務」，突破傳統定價天花板。</p>
+
+            <div class="asset-grid">
+                <div class="asset-card">
+                    <h4>實體核心錨點</h4>
+                    <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 5px;">2027年度運勢書</p>
+                    <span style="color: var(--primary); font-size: 13px;">精裝高階決策聖經</span>
+                </div>
+                <div class="asset-card">
+                    <h4>流年大局系統</h4>
+                    <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 5px;">紫微攻略</p>
+                    <a href="https://app.dreamkinin.com/" target="_blank">app.dreamkinin.com</a>
+                </div>
+                <div class="asset-card">
+                    <h4>高頻互動系統</h4>
+                    <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 5px;">紫微妙算</p>
+                    <a href="https://ifutureme.space/" target="_blank">ifutureme.space</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 二、兩種全新行銷方案 -->
+        <section id="marketing-schemes">
+            <h2>二、 雙軌交叉火網行銷方案</h2>
+
+            <!-- 方案一 -->
+            <div class="scheme-box">
+                <div class="scheme-header">
+                    <div class="scheme-title">方案一：【限量尊榮：2027 策略聖經聯名預售案】</div>
+                    <div class="price-badge">客單價 TWD $2,680 - $5,800</div>
+                </div>
+                <p style="color: var(--text-muted); margin-bottom: 15px; font-size: 15px;">定位：鎖定企業主、高階主管與投資族群。強調實體書的手感、權威性與收藏價值，與「紫微攻略」高級流年大盤資料深度綁定。</p>
+                <ul>
+                    <li><strong>6/25 - 7/10 盲鳥鎖定：</strong> 提取「紫微攻略」既有註冊會員名單，針對高資產客群進行精準型封閉式廣告，釋出大耕老師 2027 策略聖經限量精裝版訊息，建立 VIP 優先購買權預約名單。</li>
+                    <li><strong>7/15 當日一舉爆發：</strong> 早上 10:00 僅對預約名單開放。總裁限定版（定價 $5,800，含實體書 + 系統1年權限 + 限量開運羅盤）限量 500 套，利用絕版倒數在開賣首日創造最高營業額。</li>
+                </ul>
+                <div class="blockquote">
+                    <strong>高階客群文案切入：</strong><br>
+                    「2027年的重大決策，不該交給運氣。大耕老師將古老紫微大數據與現代商務策略結合。這本年度策略聖經搭配紫微攻略流年系統，是您 2027 年決策桌上不可或缺的導航儀。」
+                </div>
+            </div>
+
+            <!-- 方案二 -->
+            <div class="scheme-box">
+                <div class="scheme-header">
+                    <div class="scheme-title">方案二：【全網洗版：雙系統黑科技驅動計畫】</div>
+                    <div class="price-badge">客單價 TWD $1,980</div>
+                </div>
+                <p style="color: var(--text-muted); margin-bottom: 15px; font-size: 15px;">定位：降低前端體驗門檻，拉高實體書後端客單價。利用「紫微妙算」LINE AI 牌卡占卜高頻互動性，捲動泛大眾流量進場。</p>
+                <ul>
+                    <li><strong>6/25 - 7/14 流量蓄水：</strong> 啟動跨界（職場、兩性、財經）網網紅矩陣，在社群平台開箱展示「紫微妙算」LINE 系統抽牌。粉絲體驗後，驚嘆於 AI 解析當下卡點的精準度，自發轉發裂變。</li>
+                    <li><strong>關鍵變現卡點：</strong> 當用戶欲解鎖「2027 關鍵年度預警」時，系統引導至 7/15 實體書購買頁面，主打「黑科技標準版」組合包（實體精裝書 + 免費解鎖 LINE 系統 6 個月尊榮權限）。</li>
+                </ul>
+                <div class="blockquote">
+                    <strong>大眾痛點文案切入：</strong><br>
+                    「如果紫微妙算 LINE 隨身占卜解開了你眼前的困惑，那麼大耕老師的 2027 實體年度運勢書，將帶你俯瞰整年的命運大局。雙系統搭配，讓 AI 顧問與實體聖經陪你逆風翻盤。」
+                </div>
+            </div>
+        </section>
+
+        <!-- 三、數據推算與預算 -->
+        <section id="financial-model">
+            <h2>三、 市場數據推算與預算配置</h2>
+            <p style="margin-bottom: 15px;">本案以總營業額 <strong>TWD $5,000,000</strong> 為目標，設定綜合平均客單價（AOV）為 <strong>$2,200</strong>，預計銷售 <strong>2,273</strong> 本高階實體精裝組合包。整體電商轉換率目標設定為 <strong>1.5%</strong>。</p>
+
+            <h3 style="font-size: 16px; margin: 20px 0 10px 0; color: var(--text-main);">流量漏斗推算模型</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>漏斗層級</th>
+                        <th>數據推算依據</th>
+                        <th>目標數據</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>1. 最終購買人數</strong></td>
+                        <td>營業額目標 $5,000,000 ÷ 客單價 $2,200</td>
+                        <td style="color: var(--primary); font-weight: bold;">2,273 人</td>
+                    </tr>
+                    <tr>
+                        <td><strong>2. 購物車到達人數</strong></td>
+                        <td>最終購買人數 ÷ 購物車結帳率 25%</td>
+                        <td>9,092 人</td>
+                    </tr>
+                    <tr>
+                        <td><strong>3. 銷售頁總瀏覽量</strong></td>
+                        <td>最終購買人數 ÷ 網站轉換率 1.5%</td>
+                        <td>151,533 訪客</td>
+                    </tr>
+                    <tr>
+                        <td><strong>4. 前端系統互動基數</strong></td>
+                        <td>紫微妙算 LINE 獲客名單與紫微攻略不重複訪客</td>
+                        <td>60,000 人</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3 style="font-size: 16px; margin: 30px 0 15px 0; color: var(--text-main);">行銷預算精確配置（總預算：TWD $1,200,000）</h3>
+            <div class="budget-container">
+
+                <div class="budget-row">
+                    <span>Meta / Google 轉化再行銷廣告</span>
+                    <strong>$500,000 (41.7%)</strong>
+                </div>
+                <div class="progress-bar-bg"><div class="progress-bar-fill" style="width: 41.7%;"></div></div>
+
+                <div class="budget-row">
+                    <span>LINE 官方帳號 / 抽牌名單獲取廣告費</span>
+                    <strong>$300,000 (25.0%)</strong>
+                </div>
+                <div class="progress-bar-bg"><div class="progress-bar-fill" style="width: 25.0%;"></div></div>
+
+                <div class="budget-row">
+                    <span>網紅矩陣合作固定車馬費（其餘採分潤制）</span>
+                    <strong>$250,000 (20.8%)</strong>
+                </div>
+                <div class="progress-bar-bg"><div class="progress-bar-fill" style="width: 20.8%;"></div></div>
+
+                <div class="budget-row">
+                    <span>實體書高級精裝打樣與包裝視覺設計</span>
+                    <strong>$100,000 (8.3%)</strong>
+                </div>
+                <div class="progress-bar-bg"><div class="progress-bar-fill" style="width: 8.3%;"></div></div>
+
+                <div class="budget-row">
+                    <span>雙系統 API 串接與伺服器高流量加載優化</span>
+                    <strong>$50,000 (4.2%)</strong>
+                </div>
+                <div class="progress-bar-bg"><div class="progress-bar-fill" style="width: 4.2%;"></div></div>
+
+            </div>
+        </section>
+
+        <footer>
+            「命裡書推廣」專案小組 • 2026 執行藍圖
+        </footer>
+
+    </div>
+
+</body>
+</html>
